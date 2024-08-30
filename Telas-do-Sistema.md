@@ -65,6 +65,25 @@ Nota: Possível falha na consulta, LabCG está alocado, mas não aparece na cons
 <img width="1172" alt="image" src="https://github.com/user-attachments/assets/f7534073-a7e0-44db-83f4-23bd3fd8ddbc">
 
 
+<img width="1172" alt="image" src="https://github.com/user-attachments/assets/a3561a71-c098-418f-8bf9-767b46d33264">
+
+<img width="1172" alt="image" src="https://github.com/user-attachments/assets/ec8431d9-da4f-4a8d-8f54-409c63e8ec62">
+
+Note: Possível falha. A consulta não retorna resultados quando uma data é selecionada. 
+
+
+<img width="649" alt="image" src="https://github.com/user-attachments/assets/cb945724-bdd7-4db5-93c2-aedd06e38273">
+
+
+<img width="894" alt="image" src="https://github.com/user-attachments/assets/d30a9530-a604-4fd1-85ce-35e14b56ea7a">
+
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/3da90dd1-00a1-4c3a-9f7a-b14386537820">
+
+<img width="1042" alt="image" src="https://github.com/user-attachments/assets/6d48b944-04e6-4635-9010-cd351d535015">
+
+Nota: Janela não pode ser redimensionada, exceto maximizar. 
+
 ## ExportPage
 
 Ao menos uma segunda tela (ExportPage) está disponível sem uso das credenciais de usuário. A tela de exportação permite que um usuário divulgue o cronograma de uma turma para consulta. O cronograma refletirá qualquer mudança realizada ao longo do andamento do semestre.
