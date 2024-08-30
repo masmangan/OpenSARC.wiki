@@ -1,5 +1,8 @@
 # Telas dos OpenSARC
 
+Este registro de telas foi realizado para servir como material didático para a disciplina de Engenharia de Requisitos da Escola Politécnica da PUCRS, em 2024/II. As telas podem auxiliar na engenharia reversa de requisitos, em complemento ao código-fonte do sistema.
+
+
 A tela inicial (DefaultPage) do sistema apresenta as alocações (reservas) de recursos nos próximos horários, a partir da data e hora correntes. A mesma tela permite a entrada no sistema para acesso às demais funções.
 
 <img width="1103" alt="image" src="https://github.com/user-attachments/assets/a9614865-071b-4a19-9e9c-862086a71f32">
