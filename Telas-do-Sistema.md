@@ -61,6 +61,10 @@ O usuário pode ter acesso à página de troca de senha. Nota: acredito que essa
 
 Nota: Possível falha na consulta, LabCG está alocado, mas não aparece na consulta!
 
+
+<img width="1172" alt="image" src="https://github.com/user-attachments/assets/f7534073-a7e0-44db-83f4-23bd3fd8ddbc">
+
+
 ## ExportPage
 
 Ao menos uma segunda tela (ExportPage) está disponível sem uso das credenciais de usuário. A tela de exportação permite que um usuário divulgue o cronograma de uma turma para consulta. O cronograma refletirá qualquer mudança realizada ao longo do andamento do semestre.
