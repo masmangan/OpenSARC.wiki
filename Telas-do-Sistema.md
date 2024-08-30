@@ -20,9 +20,34 @@ Ainda na SelectClassPage o usuário pode ter acesso às suas turmas, aos eventos
 
 O usuário pode ter acesso à página de troca de senha. Nota: acredito que essa opção não esteja mais funcionando após a autenticação integrada com o Windows!
 
+## EditClassPage
+
+<img width="1320" alt="image" src="https://github.com/user-attachments/assets/55d902c1-0efe-4d4d-bb07-f0de88442fb1">
+
+## ChangePasswordPage
+
+<img width="1320" alt="image" src="https://github.com/user-attachments/assets/3d0302e3-9aa8-434c-ae5a-936eb6730532">
+
+## AddEventPage
+
+<img width="1320" alt="image" src="https://github.com/user-attachments/assets/8003bbcd-6477-4c38-9b8a-9b7e2722910c">
+
+## ListEventsPage
+
+<img width="931" alt="image" src="https://github.com/user-attachments/assets/b35c6e1e-9ce8-48e1-9434-9e6cc0b1775a">
+
+<img width="932" alt="image" src="https://github.com/user-attachments/assets/0ffb0fb3-162f-40b7-9f0d-531b79942079">
+
+## ListFutureEventsPage
+
+<img width="932" alt="image" src="https://github.com/user-attachments/assets/4059c289-eea8-4552-96a9-6b560a2b3a3d">
+
+
 ## ExportPage
 
 Ao menos uma segunda tela (ExportPage) está disponível sem uso das credenciais de usuário. A tela de exportação permite que um usuário divulgue o cronograma de uma turma para consulta. O cronograma refletirá qualquer mudança realizada ao longo do andamento do semestre.
 
 <img width="1114" alt="image" src="https://github.com/user-attachments/assets/2f55641a-4156-420b-bb56-f80f3c7ec387">
+
+
 
