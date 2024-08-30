@@ -30,7 +30,7 @@ O usuário pode ter acesso à página de troca de senha. Nota: acredito que essa
 
 ## EditClassPage
 
-Esta tela é a principal tela do sistema. O motivo do sistema existir é permitir o planejamento do uso de recursos ao longo do semestre. Mais tarde, ao longo do semestre, esta tela permite alterar o planejamento das aulas, liberar e alocar recursos, solicitar trocas e transferir recursos diretamente para outros usuários.
+Esta tela é a principal tela do sistema. O motivo do sistema existir é permitir o planejamento do uso de recursos ao longo do semestre. Antes do início de cada semestre, o sistema permite a solicitação de reserva de recursos. Mais tarde, ao longo do semestre, esta tela permite alterar o planejamento das aulas, liberar e alocar recursos, solicitar trocas e transferir recursos diretamente para outros usuários.
 
 <img width="1320" alt="image" src="https://github.com/user-attachments/assets/55d902c1-0efe-4d4d-bb07-f0de88442fb1">
 
@@ -59,7 +59,7 @@ Esta tela permite que o usuário registre um evento que necessita de recursos, q
 
 <img width="932" alt="image" src="https://github.com/user-attachments/assets/4059c289-eea8-4552-96a9-6b560a2b3a3d">
 
-
+# Queries
 
 <img width="932" alt="image" src="https://github.com/user-attachments/assets/6fd1683e-1200-4e63-8241-6434d0348291">
 
