@@ -28,6 +28,10 @@ O usuário pode ter acesso à página de troca de senha. Nota: acredito que essa
 
 # Turmas
 
+O sistema apresenta dois estados: elaboração do planejamento acadêmico e execução do planejamento acadêmico.
+
+As telas a seguir são da execução do planejamento acadêmico, no decorrer de um semestre.
+
 ## EditClassPage
 
 Esta tela é a principal tela do sistema. O motivo do sistema existir é permitir o planejamento do uso de recursos ao longo do semestre. Antes do início de cada semestre, o sistema permite a solicitação de reserva de recursos. Mais tarde, ao longo do semestre, esta tela permite alterar o planejamento das aulas, liberar e alocar recursos, solicitar trocas e transferir recursos diretamente para outros usuários.
