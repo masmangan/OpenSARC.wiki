@@ -1,6 +1,6 @@
 # Telas dos OpenSARC
 
-Este registro de telas foi realizado para servir como material didático para a disciplina de Engenharia de Requisitos da Escola Politécnica da PUCRS, em 2024/II. As telas podem auxiliar na engenharia reversa de requisitos, em complemento ao código-fonte do sistema.
+Este registro de telas foi realizado para servir como material didático para a disciplina de Engenharia de Requisitos da Escola Politécnica da PUCRS, em 23/10/2024. As telas podem auxiliar na engenharia reversa de requisitos, em complemento ao código-fonte do sistema.
 
 ## DefaultPage
 
