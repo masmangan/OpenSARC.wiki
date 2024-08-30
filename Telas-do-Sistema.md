@@ -12,8 +12,9 @@ A tela inicial (DefaultPage) do sistema apresenta as alocações (reservas) de r
 
 <figure>
   <img width="1103" alt="image" src="https://github.com/user-attachments/assets/a9614865-071b-4a19-9e9c-862086a71f32" alt="DefaultPage with next allocations for this day and time on bottom, login panel on top, repository and about links on footer"/>
-  <figcaption>DefaultPage</figcaption>
+  <figcaption>DefaultPage com próximos eventos, painel de autenticação, referências para o repositório e página sobre o sistema.</figcaption>
 </figure>
+
 
 Caso o usuário realize a autenticação, são apresentadas as opções para escolha de turma, cadastro de turmas e consultas.
 
