@@ -51,6 +51,16 @@ O usuário pode ter acesso à página de troca de senha. Nota: acredito que essa
 <img width="1034" alt="image" src="https://github.com/user-attachments/assets/4f32f502-7f6e-49c5-a2f5-af37cca116a7">
 
 
+<img width="1293" alt="image" src="https://github.com/user-attachments/assets/9e6fb7d0-03f9-472d-8cb9-b1d8427b6c5f">
+
+<img width="1293" alt="image" src="https://github.com/user-attachments/assets/af85e0ea-4381-4960-bb5e-4138abcfdaae">
+
+<img width="1293" alt="image" src="https://github.com/user-attachments/assets/f987263d-e0c8-4fec-a158-cf59d25a749b">
+
+<img width="1293" alt="image" src="https://github.com/user-attachments/assets/6f1bcf16-9d8b-4d0d-97b4-4dd5b44a5248">
+
+Nota: Possível falha na consulta, LabCG está alocado, mas não aparece na consulta!
+
 ## ExportPage
 
 Ao menos uma segunda tela (ExportPage) está disponível sem uso das credenciais de usuário. A tela de exportação permite que um usuário divulgue o cronograma de uma turma para consulta. O cronograma refletirá qualquer mudança realizada ao longo do andamento do semestre.
