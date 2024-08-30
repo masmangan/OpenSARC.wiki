@@ -2,8 +2,9 @@
 
 Este registro de telas foi realizado para servir como material didático para a disciplina de Engenharia de Requisitos da Escola Politécnica da PUCRS, em 23/10/2024. As telas podem auxiliar na engenharia reversa de requisitos, em complemento ao código-fonte do sistema.
 
-# Captura de Telas
-As telas recebem nome similares aos nomes usados nos recursos. 
+# Telas de Consulta
+
+As telas de consulta não necessitam de autenticação.
 
 ## DefaultPage
 
