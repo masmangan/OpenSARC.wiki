@@ -2,9 +2,9 @@
 
 Este registro de telas foi realizado para servir como material didático para a disciplina de Engenharia de Requisitos da Escola Politécnica da PUCRS, em 23/10/2024. As telas podem auxiliar na engenharia reversa de requisitos, em complemento ao código-fonte do sistema.
 
-# Telas de Consulta
+# Telas de Consulta Sem Autenticação
 
-As telas de consulta não necessitam de autenticação.
+Ao menos duas telas são usadas para divulgar o planejamento de uso de recursos sem a necessidade de autenticação.
 
 ## DefaultPage
 
