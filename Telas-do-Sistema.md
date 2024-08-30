@@ -36,6 +36,23 @@ Esta tela é a principal tela do sistema. O motivo do sistema existir é permiti
 
 
 
+<img width="649" alt="image" src="https://github.com/user-attachments/assets/cb945724-bdd7-4db5-93c2-aedd06e38273">
+
+
+<img width="894" alt="image" src="https://github.com/user-attachments/assets/d30a9530-a604-4fd1-85ce-35e14b56ea7a">
+
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/3da90dd1-00a1-4c3a-9f7a-b14386537820">
+
+<img width="1042" alt="image" src="https://github.com/user-attachments/assets/6d48b944-04e6-4635-9010-cd351d535015">
+
+
+![image](https://github.com/user-attachments/assets/c70ebc64-d751-4f63-8f47-9f8a0f9bcc02)
+
+<img width="942" alt="image" src="https://github.com/user-attachments/assets/42011e38-bc5a-4604-ac51-dab33464f4f3">
+
+Nota: Janela não pode ser redimensionada, exceto maximizar. 
+
 
 ## ChangePasswordPage
 
@@ -91,22 +108,7 @@ Nota: Possível falha na consulta, LabCG está alocado, mas não aparece na cons
 Note: Possível falha. A consulta não retorna resultados quando uma data é selecionada. 
 
 
-<img width="649" alt="image" src="https://github.com/user-attachments/assets/cb945724-bdd7-4db5-93c2-aedd06e38273">
 
-
-<img width="894" alt="image" src="https://github.com/user-attachments/assets/d30a9530-a604-4fd1-85ce-35e14b56ea7a">
-
-
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/3da90dd1-00a1-4c3a-9f7a-b14386537820">
-
-<img width="1042" alt="image" src="https://github.com/user-attachments/assets/6d48b944-04e6-4635-9010-cd351d535015">
-
-
-![image](https://github.com/user-attachments/assets/c70ebc64-d751-4f63-8f47-9f8a0f9bcc02)
-
-<img width="942" alt="image" src="https://github.com/user-attachments/assets/42011e38-bc5a-4604-ac51-dab33464f4f3">
-
-Nota: Janela não pode ser redimensionada, exceto maximizar. 
 
 ## ExportPage
 
