@@ -82,6 +82,12 @@ Note: Possível falha. A consulta não retorna resultados quando uma data é sel
 
 <img width="1042" alt="image" src="https://github.com/user-attachments/assets/6d48b944-04e6-4635-9010-cd351d535015">
 
+
+<img width="1006" alt="image" src="https://github.com/user-attachments/assets/ba0d3309-dcec-47f1-a49f-11c74776e044">
+
+<img width="1116" alt="image" src="https://github.com/user-attachments/assets/7fdabbd6-38e4-49e1-924c-049360b228c5">
+
+
 Nota: Janela não pode ser redimensionada, exceto maximizar. 
 
 ## ExportPage
