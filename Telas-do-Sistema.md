@@ -23,6 +23,8 @@ Ainda na SelectClassPage o usuário pode ter acesso às suas turmas, aos eventos
 
 O usuário pode ter acesso à página de troca de senha. Nota: acredito que essa opção não esteja mais funcionando após a autenticação integrada com o Windows!
 
+# Turmas
+
 ## EditClassPage
 
 Esta tela é a principal tela do sistema. O motivo do sistema existir é permitir o planejamento do uso de recursos ao longo do semestre. Mais tarde, ao longo do semestre, esta tela permite alterar o planejamento das aulas, liberar e alocar recursos, solicitar trocas e transferir recursos diretamente para outros usuários.
@@ -37,6 +39,8 @@ Esta tela é a principal tela do sistema. O motivo do sistema existir é permiti
 Esta tela permite que o usuário altere sua própria senha.
 
 <img width="1320" alt="image" src="https://github.com/user-attachments/assets/3d0302e3-9aa8-434c-ae5a-936eb6730532">
+
+# Eventos
 
 ## AddEventPage
 
