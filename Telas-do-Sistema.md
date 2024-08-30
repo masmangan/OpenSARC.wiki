@@ -36,11 +36,19 @@ O usuário pode ter acesso à página de troca de senha. Nota: acredito que essa
 
 <img width="931" alt="image" src="https://github.com/user-attachments/assets/b35c6e1e-9ce8-48e1-9434-9e6cc0b1775a">
 
-<img width="932" alt="image" src="https://github.com/user-attachments/assets/0ffb0fb3-162f-40b7-9f0d-531b79942079">
-
 ## ListFutureEventsPage
 
 <img width="932" alt="image" src="https://github.com/user-attachments/assets/4059c289-eea8-4552-96a9-6b560a2b3a3d">
+
+
+
+<img width="932" alt="image" src="https://github.com/user-attachments/assets/6fd1683e-1200-4e63-8241-6434d0348291">
+
+
+<img width="1034" alt="image" src="https://github.com/user-attachments/assets/29dba2df-1a5e-47f1-8f24-531ac1215d0c">
+
+
+<img width="1034" alt="image" src="https://github.com/user-attachments/assets/4f32f502-7f6e-49c5-a2f5-af37cca116a7">
 
 
 ## ExportPage
