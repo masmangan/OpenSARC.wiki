@@ -10,6 +10,11 @@ A primeira tela da navegação permite consulta às alocações para os próximo
 
 A tela inicial (DefaultPage) do sistema apresenta as alocações (reservas) de recursos nos próximos horários, a partir da data e hora correntes. A mesma tela permite a entrada no sistema para acesso às demais funções.
 
+<figure>
+  <img width="1103" alt="image" src="https://github.com/user-attachments/assets/a9614865-071b-4a19-9e9c-862086a71f32" alt="my alt text"/>
+  <figcaption>DefaultPage</figcaption>
+</figure>
+
 <img width="1103" alt="image" src="https://github.com/user-attachments/assets/a9614865-071b-4a19-9e9c-862086a71f32">
 (DefaultPage)
 
