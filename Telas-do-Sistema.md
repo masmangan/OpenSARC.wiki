@@ -11,6 +11,7 @@ A primeira tela da navegação permite consulta às alocações para os próximo
 A tela inicial (DefaultPage) do sistema apresenta as alocações (reservas) de recursos nos próximos horários, a partir da data e hora correntes. A mesma tela permite a entrada no sistema para acesso às demais funções.
 
 <img width="1103" alt="image" src="https://github.com/user-attachments/assets/a9614865-071b-4a19-9e9c-862086a71f32">
+(DefaultPage)
 
 Caso o usuário realize a autenticação, são apresentadas as opções para escolha de turma, cadastro de turmas e consultas.
 
@@ -19,6 +20,7 @@ Caso o usuário realize a autenticação, são apresentadas as opções para esc
 Após a autenticação, o usuário navega para a página de seleção de turma (SelectClassPage).
 
 <img width="1143" alt="image" src="https://github.com/user-attachments/assets/6e337331-cb2b-4880-b220-285bbaa22209">
+(SelectClassPage)
 
 Essa pagina mantém o rodapé da página principal com acesso às páginas no Github com o repositório e informações sobre o sistema. Duas opções no lado direito superior oferecer acesso ao manual do sistema e também permitem ao usuário sair do sistema, retornando à DefaultPage.
 
@@ -37,11 +39,11 @@ As telas a seguir são da execução do planejamento acadêmico, no decorrer de 
 Esta tela é a principal tela do sistema. O motivo do sistema existir é permitir o planejamento do uso de recursos ao longo do semestre. Antes do início de cada semestre, o sistema permite a solicitação de reserva de recursos. Mais tarde, ao longo do semestre, esta tela permite alterar o planejamento das aulas, liberar e alocar recursos, solicitar trocas e transferir recursos diretamente para outros usuários.
 
 <img width="1320" alt="image" src="https://github.com/user-attachments/assets/55d902c1-0efe-4d4d-bb07-f0de88442fb1">
-
+(EditClassPage)
 
 
 <img width="649" alt="image" src="https://github.com/user-attachments/assets/cb945724-bdd7-4db5-93c2-aedd06e38273">
-
+(Detalhe da EditClassPage, tipos de atividades)
 
 <img width="894" alt="image" src="https://github.com/user-attachments/assets/d30a9530-a604-4fd1-85ce-35e14b56ea7a">
 
