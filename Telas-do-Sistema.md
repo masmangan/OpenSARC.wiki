@@ -22,6 +22,8 @@ O usuário pode ter acesso à página de troca de senha. Nota: acredito que essa
 
 ## EditClassPage
 
+Esta tela é a principal tela do sistema. O motivo do sistema existir é permitir o planejamento do uso de recursos ao longo do semestre. Também ao longo do semestre
+
 <img width="1320" alt="image" src="https://github.com/user-attachments/assets/55d902c1-0efe-4d4d-bb07-f0de88442fb1">
 
 ## ChangePasswordPage
