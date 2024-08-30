@@ -92,8 +92,9 @@ Note: Possível falha. A consulta não retorna resultados quando uma data é sel
 <img width="1042" alt="image" src="https://github.com/user-attachments/assets/6d48b944-04e6-4635-9010-cd351d535015">
 
 
-<img width="1116" alt="image" src="https://github.com/user-attachments/assets/14bd558e-9dca-4da8-ac53-db68d5a8add8">
+![image](https://github.com/user-attachments/assets/c70ebc64-d751-4f63-8f47-9f8a0f9bcc02)
 
+<img width="942" alt="image" src="https://github.com/user-attachments/assets/42011e38-bc5a-4604-ac51-dab33464f4f3">
 
 Nota: Janela não pode ser redimensionada, exceto maximizar. 
 
