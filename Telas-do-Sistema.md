@@ -1,6 +1,6 @@
 # Objetivo
 
-Este registro de telas foi realizado para servir como material didático para a disciplina de Engenharia de Requisitos da Escola Politécnica da PUCRS, em 23/10/2024. As telas podem auxiliar na engenharia reversa de requisitos, em complemento ao código-fonte do sistema.
+Este registro de telas serve como material didático para uma tarefa da disciplina de Engenharia de Requisitos da Escola Politécnica da PUCRS, em uma aula do 23/10/2024. As telas podem auxiliar na engenharia reversa de requisitos, em complemento ao código-fonte do sistema.
 
 # Navegação Inicial
 
@@ -16,26 +16,34 @@ A tela inicial (DefaultPage) do sistema apresenta as alocações (reservas) de r
 </figure>
 
 
-Caso o usuário realize a autenticação, são apresentadas as opções para escolha de turma, cadastro de turmas e consultas.
-
 ## SelectClassPage
 
-Após a autenticação, o usuário navega para a página de seleção de turma (SelectClassPage).
+Quando autenticado na DefaultPage, o usuário navega para a página de seleção de turma (SelectClassPage).
 
 <img width="1143" alt="image" src="https://github.com/user-attachments/assets/6e337331-cb2b-4880-b220-285bbaa22209">
 (SelectClassPage)
 
-Essa pagina mantém o rodapé da página principal com acesso às páginas no Github com o repositório e informações sobre o sistema. Duas opções no lado direito superior oferecer acesso ao manual do sistema e também permitem ao usuário sair do sistema, retornando à DefaultPage.
 
-Ainda na SelectClassPage o usuário pode ter acesso às suas turmas, aos eventos e consultas.
+Na SelectClassPage o usuário pode ter acesso às suas turmas, aos eventos e às consultas.
 
-O usuário pode ter acesso à página de troca de senha. Nota: acredito que essa opção não esteja mais funcionando após a autenticação integrada com o Windows!
+Essas três áreas do menu lateral e outros dois elementos aparecem em todas as páginas autenticadas. 
+
+
+Cada página apresenta o mesmo rodapé da DefaultPage, com acesso às páginas no Github, tanto o repositório como a wiki de informações sobre o sistema. 
+
+Duas opções no lado direito superior oferecem acesso ao manual do sistema e também permitem ao usuário sair do sistema, retornando à DefaultPage.
+
+No menu lateral o usuário pode ter acesso a uma página de troca de senha. Nota: acredito que essa opção não esteja mais funcionando após a autenticação integrada com o Windows!
+
 
 # Turmas
 
 O sistema apresenta dois estados: elaboração do planejamento acadêmico e execução do planejamento acadêmico.
 
-As telas a seguir são da execução do planejamento acadêmico, no decorrer de um semestre.
+No caso da elaboração do planejamento acadêmico, são atualizados os cadastros de professores e turmas do semestre. Os professores realizam o planejamento de cada turma e aguardam a distribuição de recursos solicitados. Nesta etapa, os recursos são selecionados por tipo (ex. Laboratório, Projetor). Neste momento, é realizada uma solicitação de recurso. Após todas as solicitações terem sido registradas, os recursos são distribuídos. Nem todas as solicitações podem ser contempladas.
+
+As telas a seguir são da execução do planejamento acadêmico, no decorrer de um semestre. Neste caso, as reservas já foram divulgadas e são realizados o acompanhamento do plano e ajustes.
+ Nesta etapa, os recursos são selecionados por instância (ex. Laboratório 309, Notebook 01). Neste caso a reserva obtida é válida imediatamente.
 
 ## EditClassPage
 
