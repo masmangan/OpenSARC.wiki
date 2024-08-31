@@ -52,17 +52,26 @@ Esta tela é a principal tela do sistema. O motivo do sistema existir é permiti
 <img width="1320" alt="image" src="https://github.com/user-attachments/assets/55d902c1-0efe-4d4d-bb07-f0de88442fb1">
 (EditClassPage)
 
-
+O sistema apresenta dez atividades diferentes. As atividades mais importantes são as avaliações.
+ 
 <img width="649" alt="image" src="https://github.com/user-attachments/assets/cb945724-bdd7-4db5-93c2-aedd06e38273">
 (Detalhe da EditClassPage, tipos de atividades)
 
+Os recursos computacionais são agrupados por tipo. A sala de aula laboratório é o tipo mais importante.
+
 <img width="894" alt="image" src="https://github.com/user-attachments/assets/d30a9530-a604-4fd1-85ce-35e14b56ea7a">
 
+Se um recurso está reservado, ele pode ser liberado, transferido ou trocado por outro recurso.
+
+A transferência é realizada diretamente para outro professor, mantendo data e horário. Utilizado quando um professor solicita um recurso que não foi concedido inicialmente. Ao longo do semestre ocorrem ajustes deste tipo com baixa frequência. Liberar um recurso pode causar a situação de que um professor diferente do solicitante obtenha o recurso. 
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/3da90dd1-00a1-4c3a-9f7a-b14386537820">
 
+A troca de recurso é realizada diretamente sobre outro recurso reservado por outro professor. Utilizado quando um professor deseja manter salas contíguas ou no mesmo andar de outra atividade.
+
 <img width="1042" alt="image" src="https://github.com/user-attachments/assets/6d48b944-04e6-4635-9010-cd351d535015">
 
+As opções de compartilhar calendário permitem a integração com sistemas de agendas de compromisso. Todo o planejamento é exportado em um formato que pode manter um vínculo com o OpenSARC, de forma que mudanças no planejamento sejam refletidas, ou somente copiados, de forma que a exportação deve ser refeita para refletir alterações.
 
 ![image](https://github.com/user-attachments/assets/c70ebc64-d751-4f63-8f47-9f8a0f9bcc02)
 
