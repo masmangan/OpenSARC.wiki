@@ -137,7 +137,9 @@ Nota: Possível falha na consulta, LabCG está alocado, mas não aparece na cons
 Note: Possível falha. A consulta não retorna resultados quando uma data é selecionada. 
 
 
+<img width="921" alt="image" src="https://github.com/user-attachments/assets/e636f1aa-9fe4-4fe8-a7d1-9aadd0922dbc">
 
+Capturar telas de eventos, trocas e transferências.
 
 ## ExportPage
 
