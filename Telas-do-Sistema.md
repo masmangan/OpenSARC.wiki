@@ -123,6 +123,7 @@ Cadastrar evento
 
 <img width="1319" alt="image" src="https://github.com/user-attachments/assets/e655b8d8-bf82-4151-bedd-40543566c24a">
 
+<img width="1433" alt="image" src="https://github.com/user-attachments/assets/83fe835d-7bb5-45a6-a8d5-df9e0556dfc4">
 
 ## ListEventsPage
 
