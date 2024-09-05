@@ -83,6 +83,8 @@ As opções de compartilhar calendário permitem a integração com sistemas de 
 Nota: Janela não pode ser redimensionada, exceto maximizar. 
 
 
+
+
 ## ChangePasswordPage
 
 Esta tela permite que o usuário altere sua própria senha.
@@ -96,6 +98,27 @@ Esta tela permite que o usuário altere sua própria senha.
 Esta tela permite que o usuário registre um evento que necessita de recursos, quando o evento ocorre fora do horário de uma aula, por exemplo, uma banca de trabalho de conclusão.
 
 <img width="1320" alt="image" src="https://github.com/user-attachments/assets/8003bbcd-6477-4c38-9b8a-9b7e2722910c">
+
+Cadastrar evento
+
+<img width="804" alt="image" src="https://github.com/user-attachments/assets/80834593-92f2-4267-8560-7f04229fd483">
+
+<img width="1319" alt="image" src="https://github.com/user-attachments/assets/62938935-e7aa-4713-9d86-cf82d1f8f121">
+
+<img width="1319" alt="image" src="https://github.com/user-attachments/assets/a43450a7-a882-4145-9974-1cb745a670db">
+
+<img width="1319" alt="image" src="https://github.com/user-attachments/assets/6bd9b200-4826-4a53-945c-3621c640d6b3">
+
+<img width="1319" alt="image" src="https://github.com/user-attachments/assets/5835eee5-7645-4f8f-94c7-4ed799e68d33">
+
+<img width="686" alt="image" src="https://github.com/user-attachments/assets/d7bd81dd-3108-4d2e-9729-a49b4c1bc0a4">
+
+<img width="462" alt="image" src="https://github.com/user-attachments/assets/149d88a0-774d-4b74-a620-ae47ccf32fc6">
+
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/c990d51d-12ac-4b16-aed0-4c04417f9ead">
+
+<img width="462" alt="image" src="https://github.com/user-attachments/assets/51168402-7313-48ae-88b3-0a8469c25db8">
+
 
 ## ListEventsPage
 
