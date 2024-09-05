@@ -119,6 +119,8 @@ Cadastrar evento
 
 <img width="462" alt="image" src="https://github.com/user-attachments/assets/51168402-7313-48ae-88b3-0a8469c25db8">
 
+<img width="1319" alt="image" src="https://github.com/user-attachments/assets/0e3d4abf-89ba-4bac-bdd7-0f1c0e5a802b">
+
 
 ## ListEventsPage
 
